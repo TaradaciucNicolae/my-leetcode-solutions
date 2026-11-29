@@ -1,9 +1,13 @@
 class Solution:
     def canAliceWin(self, n: int) -> bool:
-        remove = 10
-        alice_turn = True
-        while n >= remove:
-            n -= remove
-            remove -= 1
-            alice_turn = not alice_turn
-        return not alice_turn
+
+        step = 10
+        win = True
+
+        while n >= 0:
+            n -= step
+            step -= 1
+
+            win = not win
+
+        return win
